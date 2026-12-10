@@ -26,6 +26,7 @@ describe('features/create-append-anything - editor actions', function() {
     })
   );
 
+
   describe('#appendElement', function() {
 
     it('should open append element', inject(function(elementRegistry, selection, editorActions, eventBus) {

@@ -22,6 +22,7 @@ describe('features/palette', function() {
     additionalModules: [ CreateMenuModule ]
   }));
 
+
   describe('create', function() {
 
     it('should trigger create menu', inject(function(popupMenu, canvas) {

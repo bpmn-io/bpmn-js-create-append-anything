@@ -139,6 +139,7 @@ describe('<ElementTemplatesCreateProviderSpec>', function() {
 
   });
 
+
   describe('search', function() {
 
     it('should be searchable by keywords', inject(function(canvas) {
