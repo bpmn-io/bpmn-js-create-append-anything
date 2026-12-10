@@ -27,6 +27,7 @@ describe('features/popup-menu - create menu provider', function() {
     })
   );
 
+
   describe('create', function() {
 
     describe('task', function() {

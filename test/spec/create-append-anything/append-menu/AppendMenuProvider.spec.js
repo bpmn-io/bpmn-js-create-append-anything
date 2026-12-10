@@ -328,7 +328,6 @@ describe('features/create-append-anything - append menu provider', function() {
 
       });
 
-
     });
 
 
@@ -413,9 +412,12 @@ describe('features/create-append-anything - append menu provider', function() {
         // then
         expect(outgoingFlows).to.have.length(2);
       }));
+
     });
 
+
     describe('should trigger create mode', function() {
+
       it('link intermediate catch event', inject(function(elementRegistry, eventBus) {
 
         // given
@@ -433,6 +435,7 @@ describe('features/create-append-anything - append menu provider', function() {
         // then
         expect(initSpy).to.have.been.called;
       }));
+
     });
 
 
@@ -458,6 +461,7 @@ describe('features/create-append-anything - append menu provider', function() {
         expect(taskWithBoundary.attachers).to.have.length(1);
       }));
 
+
       it('should NOT auto-attach when rules disallow attachment', inject(function(elementRegistry, eventBus) {
 
         // given
@@ -475,6 +479,7 @@ describe('features/create-append-anything - append menu provider', function() {
         expect(createInitSpy).to.have.been.called;
         expect(receiveTask.attachers || []).to.be.empty;
       }));
+
 
       it('should auto-attach when element has no attachers and rules allow', inject(function(elementRegistry, selection) {
 
@@ -499,6 +504,7 @@ describe('features/create-append-anything - append menu provider', function() {
         expect(selection.get()[0]).to.equal(boundaryEvent);
       }));
 
+
       it('should append via dragstart', inject(function(elementRegistry, eventBus) {
 
         // given
@@ -521,6 +527,7 @@ describe('features/create-append-anything - append menu provider', function() {
         expect(task.attachers).to.have.length(1);
       }));
 
+
       it('should undo', inject(function(elementRegistry, commandStack) {
 
         // given
@@ -541,6 +548,7 @@ describe('features/create-append-anything - append menu provider', function() {
         // then
         expect(task.attachers).to.be.empty;
       }));
+
 
       it('should redo', inject(function(elementRegistry, commandStack) {
 
@@ -563,6 +571,7 @@ describe('features/create-append-anything - append menu provider', function() {
         // then
         expect(task.attachers).to.have.length(1);
       }));
+
     });
 
 
