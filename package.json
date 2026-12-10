@@ -76,7 +76,7 @@
     "rollup": "^4.69.2",
     "sinon": "^22.1.0",
     "sinon-chai": "^4.0.1",
-    "webpack": "^5.108.0",
+    "webpack": "^5.113.0",
     "zeebe-bpmn-moddle": "^2.0.1"
   }
 }
