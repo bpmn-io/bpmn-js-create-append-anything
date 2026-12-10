@@ -53,9 +53,9 @@
     "@testing-library/preact": "^3.2.6",
     "babel-loader": "^10.1.1",
     "babel-plugin-istanbul": "^8.0.0",
-    "bpmn-js": "^18.27.0",
-    "bpmn-js-element-templates": "^2.27.0",
-    "bpmn-js-properties-panel": "^5.60.0",
+    "bpmn-js": "^18.33.1",
+    "bpmn-js-element-templates": "^2.41.0",
+    "bpmn-js-properties-panel": "^5.65.4",
     "chai": "^6.3.0",
     "cross-env": "^10.1.0",
     "downloadjs": "^1.4.7",
@@ -77,6 +77,6 @@
     "sinon": "^22.1.0",
     "sinon-chai": "^4.0.1",
     "webpack": "^5.108.0",
-    "zeebe-bpmn-moddle": "^2.0.0"
+    "zeebe-bpmn-moddle": "^2.0.1"
   }
 }
